@@ -1,0 +1,8 @@
+*.cdslck
+*.log
+*.raw
+psf/
+simulation/
+cds.lib
+*.env
+*.bak
